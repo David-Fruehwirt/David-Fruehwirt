@@ -9,71 +9,54 @@ I'm a fourth-year computer science student at [HTL Leonding](https://www.htl-leo
 
 ## Things I've built
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/LPuehringerStudent/ByteBrawl">ByteBrawl</a> · Major contributor</h3>
-      <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Godot-Dark.svg" width="29" height="29" alt="Godot" title="Godot"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CS.svg" width="29" height="29" alt="C#" title="C#"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Blender-Dark.svg" width="29" height="29" alt="Blender" title="Blender"></p>
-      <p>A 2D platform fighter built with Godot and C#, with local versus, online play, and a training mode. I developed Sprongo as a playable fighter, added offline matches against computer opponents, and made character-select animations in Blender.</p>
-      <p><sub><a href="https://github.com/LPuehringerStudent/ByteBrawl/pull/32">View my merged contribution</a></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/auspex-lang/auspex">Auspex</a></h3>
-      <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/C.svg" width="25" height="25" alt="C" title="C"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/SQLite.svg" width="25" height="25" alt="SQLite" title="SQLite"></p>
-      <p>A database scripting language with inline SQL and SQLite support. I implemented the <code>-D</code> option for conditional compilation and added compiler tests, CLI tests, and documentation.</p>
-      <p><sub>Open-source contributor · <a href="https://github.com/auspex-lang/auspex/pull/42">Merged pull request</a></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LPuehringerStudent/EmberExchange">EmberExchange</a></h3>
-      <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Angular-Dark.svg" width="25" height="25" alt="Angular" title="Angular"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg" width="25" height="25" alt="TypeScript" title="TypeScript"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/ExpressJS-Dark.svg" width="25" height="25" alt="Express" title="Express"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" width="25" height="25" alt="PostgreSQL" title="PostgreSQL"></p>
-      <p>A marketplace and collection game with live multiplayer card games. I built parts of the Angular frontend and contributed to the TypeScript middle layer.</p>
-      <p><sub>Full-stack team project · HTL Leonding</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LPuehringerStudent/stadttopia">Stadttopia</a></h3>
-      <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Godot-Dark.svg" width="25" height="25" alt="Godot" title="Godot"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" width="25" height="25" alt="Python" title="Python"></p>
-      <p>A city-management game based on open data from Linz. I worked on 3D models, art, and the user interface.</p>
-      <p><sub>2nd place · Ars Electronica AI Hackathon 2026</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LPuehringerStudent/RedQuorum">RedQuorum</a></h3>
-      <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" width="25" height="25" alt="Python" title="Python"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Angular-Dark.svg" width="25" height="25" alt="Angular" title="Angular"></p>
-      <p>Our team's prototype for AI-assisted security review, with a Python backend and an Angular dashboard.</p>
-      <p><sub>1st place · Youth Entrepreneurship Week</sub></p>
-    </td>
-  </tr>
-</table>
+### [ByteBrawl](https://github.com/LPuehringerStudent/ByteBrawl)
+
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Godot-Dark.svg" width="19" height="19" alt="Godot" title="Godot"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CS.svg" width="19" height="19" alt="C#" title="C#"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Blender-Dark.svg" width="19" height="19" alt="Blender" title="Blender"> &nbsp; <sub>Major contributor</sub>
+
+> A 2D platform fighter built with Godot and C#. I developed Sprongo as a playable fighter, added offline matches against computer opponents, and made character-select animations in Blender.
+
+<dl>
+  <dt><a href="https://github.com/auspex-lang/auspex">Auspex</a></dt>
+  <dd>
+    <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/C.svg" width="19" height="19" alt="C" title="C"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/SQLite.svg" width="19" height="19" alt="SQLite" title="SQLite"> &nbsp; <sub>Open-source contributor</sub></p>
+    <p>A database scripting language with inline SQL and SQLite support. I implemented conditional compilation through the <code>-D</code> option and added compiler tests, CLI tests, and documentation.</p>
+  </dd>
+  <dt><a href="https://github.com/LPuehringerStudent/EmberExchange">EmberExchange</a></dt>
+  <dd>
+    <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Angular-Dark.svg" width="19" height="19" alt="Angular" title="Angular"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg" width="19" height="19" alt="TypeScript" title="TypeScript"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/ExpressJS-Dark.svg" width="19" height="19" alt="Express" title="Express"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" width="19" height="19" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <sub>Full-stack team project</sub></p>
+    <p>A marketplace and collection game with live multiplayer card games. I built parts of the Angular frontend and contributed to the TypeScript middle layer.</p>
+  </dd>
+  <dt><a href="https://github.com/LPuehringerStudent/stadttopia">Stadttopia</a></dt>
+  <dd>
+    <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Godot-Dark.svg" width="19" height="19" alt="Godot" title="Godot"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" width="19" height="19" alt="Python" title="Python"> &nbsp; <sub>2nd place · Ars Electronica AI Hackathon 2026</sub></p>
+    <p>A city-management game based on open data from Linz. I worked on 3D models, art, and the user interface.</p>
+  </dd>
+  <dt><a href="https://github.com/LPuehringerStudent/RedQuorum">RedQuorum</a></dt>
+  <dd>
+    <p><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" width="19" height="19" alt="Python" title="Python"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Angular-Dark.svg" width="19" height="19" alt="Angular" title="Angular"> &nbsp; <sub>1st place · Youth Entrepreneurship Week</sub></p>
+    <p>Our team's prototype for AI-assisted security review, with a Python backend and an Angular dashboard.</p>
+  </dd>
+</dl>
 
 ## What I work with
 
-<table>
-  <tr>
-    <th scope="row" align="left" width="24%">Languages</th>
-    <td><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg" width="32" height="32" alt="TypeScript" title="TypeScript"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CS.svg" width="32" height="32" alt="C#" title="C#"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/C.svg" width="32" height="32" alt="C" title="C"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Java-Dark.svg" width="32" height="32" alt="Java" title="Java"><br><sub>TypeScript · C# · C · Java</sub></td>
-  </tr>
-  <tr>
-    <th scope="row" align="left" width="24%">Web</th>
-    <td><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Angular-Dark.svg" width="32" height="32" alt="Angular" title="Angular"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/ExpressJS-Dark.svg" width="32" height="32" alt="Express" title="Express"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/HTML.svg" width="32" height="32" alt="HTML" title="HTML"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CSS.svg" width="32" height="32" alt="CSS" title="CSS"><br><sub>Angular · Express · HTML · CSS</sub></td>
-  </tr>
-  <tr>
-    <th scope="row" align="left" width="24%">Databases</th>
-    <td><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/SQLite.svg" width="32" height="32" alt="SQLite" title="SQLite"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"><br><sub>SQLite · PostgreSQL · SQL · PL/SQL</sub></td>
-  </tr>
-  <tr>
-    <th scope="row" align="left" width="24%">Game development</th>
-    <td><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Godot-Dark.svg" width="32" height="32" alt="Godot" title="Godot"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Blender-Dark.svg" width="32" height="32" alt="Blender" title="Blender"><br><sub>Godot · Blender</sub></td>
-  </tr>
-  <tr>
-    <th scope="row" align="left" width="24%">Developer tools</th>
-    <td><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Docker.svg" width="32" height="32" alt="Docker" title="Docker"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" width="32" height="32" alt="Git" title="Git"> <img src="./assets/profile/glyphs/jetbrains.svg" width="32" height="32" alt="JetBrains IDEs" title="JetBrains IDEs"><br><sub>Docker · Git · <code>git worktree</code> · JetBrains IDEs</sub></td>
-  </tr>
-</table>
+**Programming**  
+<kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg" width="21" height="21" alt="" title="TypeScript">&nbsp;TypeScript</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CS.svg" width="21" height="21" alt="" title="C#">&nbsp;C#</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/C.svg" width="21" height="21" alt="" title="C">&nbsp;C</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Java-Dark.svg" width="21" height="21" alt="" title="Java">&nbsp;Java</kbd>
 
-<sub>Also explored Prolog.</sub>
+**Web development**  
+<kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Angular-Dark.svg" width="21" height="21" alt="" title="Angular">&nbsp;Angular</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/ExpressJS-Dark.svg" width="21" height="21" alt="" title="Express">&nbsp;Express</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/HTML.svg" width="21" height="21" alt="" title="HTML">&nbsp;HTML</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CSS.svg" width="21" height="21" alt="" title="CSS">&nbsp;CSS</kbd>
+
+**Databases & SQL**  
+<kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/SQLite.svg" width="21" height="21" alt="" title="SQLite">&nbsp;SQLite</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" width="21" height="21" alt="" title="PostgreSQL">&nbsp;PostgreSQL</kbd> <kbd><img src="./assets/profile/glyphs/sql.svg" width="21" height="21" alt="" title="SQL">&nbsp;SQL</kbd> <kbd><img src="./assets/profile/glyphs/plsql.svg" width="21" height="21" alt="" title="PL/SQL">&nbsp;PL/SQL</kbd>
+
+**Game development & 3D**  
+<kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Godot-Dark.svg" width="21" height="21" alt="" title="Godot">&nbsp;Godot</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Blender-Dark.svg" width="21" height="21" alt="" title="Blender">&nbsp;Blender</kbd>
+
+**Developer tools**  
+<kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Docker.svg" width="21" height="21" alt="" title="Docker">&nbsp;Docker</kbd> <kbd><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" width="21" height="21" alt="" title="Git">&nbsp;Git</kbd> <kbd><img src="./assets/profile/glyphs/git-worktree.svg" width="21" height="21" alt="" title="git worktree">&nbsp;git worktree</kbd> <kbd><img src="./assets/profile/glyphs/jetbrains.svg" width="21" height="21" alt="" title="JetBrains IDEs">&nbsp;JetBrains IDEs</kbd>
+
+**Explored**  
+<kbd><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/prolog/prolog-original.svg" width="21" height="21" alt="" title="Prolog">&nbsp;Prolog</kbd>
 
 ## Contribution activity
 
