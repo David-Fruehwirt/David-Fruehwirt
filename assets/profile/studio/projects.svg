@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="59" viewBox="0 0 928 59" role="img" aria-label="Selected work">
+  <defs><linearGradient id="strip"><stop stop-color="#102c25"/><stop offset="1" stop-color="#0a1b18"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="927" height="58" rx="12" fill="url(#strip)" stroke="#275049"/>
+  <path d="M15 29.5h21m-10.5-10.5v21" stroke="#9bffdf" stroke-opacity=".5"/>
+  <circle cx="25.5" cy="29.5" r="4.25" fill="#9bffdf"/>
+  <text x="52" y="40" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" fill="#edfff8" font-size="29" font-weight="800" letter-spacing="-.5">Selected work</text>
+  <path d="M864 29.5h12l6-8 7 16 7-8h12" stroke="#70b7a3" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M496 29.5H846" stroke="#305e51" stroke-dasharray="2 4"/>
+</svg>

@@ -1,39 +1,39 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/wordmark-dark.svg">
-  <img src="./assets/profile/wordmark-light.svg" alt="David Frühwirt · Full-stack development" width="928">
-</picture>
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/studio/hero-static.svg"><img src="./assets/profile/studio/hero.svg" width="928" alt="David Frühwirt. Full-stack development. Fourth-year computer science student at HTL Leonding."></picture>
+</p>
 
-I'm a **fourth-year computer science student at [HTL Leonding](https://www.htl-leonding.at/)**. I work across the stack, from Angular interfaces and TypeScript services to database tooling in C.
+<p align="center">
+  <img src="./assets/profile/studio/projects.svg" width="928" alt="Selected work">
+</p>
 
-## Selected work
+<p align="center">
+  <a href="https://github.com/auspex-lang/auspex"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/studio/auspex-static.svg"><img src="./assets/profile/studio/auspex.svg" width="376" alt="Auspex. Database language with inline SQL and a custom bytecode VM. My work · Conditional compilation and tests."></picture></a>
+  <a href="https://github.com/LPuehringerStudent/EmberExchange"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/studio/emberexchange-static.svg"><img src="./assets/profile/studio/emberexchange.svg" width="376" alt="EmberExchange. Virtual stove marketplace with live multiplayer card games. My work · Frontend and middle layer."></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/LPuehringerStudent/stadttopia"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/studio/stadttopia-static.svg"><img src="./assets/profile/studio/stadttopia.svg" width="376" alt="Stadttopia. Mayor game built on real city data. My work · 3D models, art and UI. 2nd place · Ars Electronica AI Hackathon."></picture></a>
+  <a href="https://github.com/LPuehringerStudent/RedQuorum"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/studio/redquorum-static.svg"><img src="./assets/profile/studio/redquorum.svg" width="376" alt="RedQuorum. Team project for AI-assisted security review. 1st place · Youth Entrepreneurship Week."></picture></a>
+</p>
 
-### [Auspex](https://github.com/auspex-lang/auspex)
+<p align="center"><a href="https://github.com/auspex-lang/auspex/pull/42"><sub>View my merged Auspex contribution ↗</sub></a></p>
 
-A procedural database language with inline SQL, a bytecode VM written in C, and support for SQLite. I added conditional compilation via the CLI's `-D` flag, with compiler tests, CLI tests, and documentation.  
-[View my merged contribution ↗](https://github.com/auspex-lang/auspex/pull/42)
+<p align="center">
+  <img src="./assets/profile/studio/activity.svg" width="928" alt="Contribution snake">
+</p>
 
-### [EmberExchange](https://github.com/LPuehringerStudent/EmberExchange)
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/studio/activity-static.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/David-Fruehwirt/David-Fruehwirt/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/David-Fruehwirt/David-Fruehwirt/output/github-contribution-grid-snake.svg" width="928" alt="Contribution snake on my GitHub contribution graph">
+  </picture>
+</p>
 
-A virtual stove marketplace and collection game with real-time multiplayer card games. I worked on the Angular frontend and the TypeScript middle layer.
+<p align="center">
+  <img src="./assets/profile/studio/stack.svg" width="928" alt="Tech stack">
+</p>
 
-### [Stadttopia](https://github.com/LPuehringerStudent/stadttopia)
-
-A mayor game built on Linz open data. I worked on 3D models, art, and UI. Our team placed **second at the Ars Electronica AI Hackathon 2026**.
-
-### [RedQuorum](https://github.com/LPuehringerStudent/RedQuorum)
-
-An AI-assisted security review project that took **first place at Youth Entrepreneurship Week** in Linz.
-
-## Tech stack
-
-**Languages**  
-![TypeScript](./assets/profile/icons/typescript.svg) ![C#](./assets/profile/icons/csharp.svg) ![C](./assets/profile/icons/c.svg) ![Java](./assets/profile/icons/java.svg)
-
-**Web**  
-![Angular](./assets/profile/icons/angular.svg) ![Express](./assets/profile/icons/express.svg) ![HTML5](./assets/profile/icons/html.svg) ![CSS](./assets/profile/icons/css.svg)
-
-**Databases**  
-![SQLite](./assets/profile/icons/sqlite.svg) ![PostgreSQL](./assets/profile/icons/postgresql.svg) ![SQL](./assets/profile/icons/sql.svg) ![PL/SQL](./assets/profile/icons/plsql.svg)
-
-**Explored**  
-![Prolog](./assets/profile/icons/prolog.svg)
+<p align="center">
+  <img src="./assets/profile/studio/code-web.svg" width="376" alt="Languages and web: TypeScript, C#, C, Java, Angular, Express, HTML5 and CSS">
+  <img src="./assets/profile/studio/data-explored.svg" width="376" alt="Databases: SQLite, PostgreSQL, SQL and PL/SQL. Explored: Prolog">
+</p>
