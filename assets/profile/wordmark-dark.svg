@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="236" viewBox="0 0 928 236" role="img" aria-labelledby="title">
+  <title id="title">David Frühwirt · Full-stack development</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0e1719"/>
+      <stop offset="1" stop-color="#17282a"/>
+    </linearGradient>
+    <linearGradient id="wordmark">
+      <stop offset=".23" stop-color="#f4f8f7"/>
+      <stop offset="1" stop-color="#a6d2c9"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#608985" opacity=".58"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid-mask" maskUnits="userSpaceOnUse" x="530" y="1" width="397" height="234">
+      <rect x="530" y="1" width="397" height="234" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="926" height="234" rx="17"/>
+    </clipPath>
+  </defs>
+
+  <rect x=".5" y=".5" width="927" height="235" rx="17.5" fill="url(#background)" stroke="#385654"/>
+  <g clip-path="url(#frame)">
+    <rect x="530" width="398" height="236" fill="url(#dots)" mask="url(#grid-mask)"/>
+    <g fill="none" stroke="#4f9990" stroke-width="1">
+      <path d="M865-18 950 67 798 219 713 134Z" opacity=".23"/>
+      <path d="M865 1 931 67 798 200 732 134Z" opacity=".37"/>
+      <path d="M865 20 912 67 798 181 751 134Z" opacity=".57"/>
+      <path d="M865 39 893 67 798 162 770 134Z" opacity=".82"/>
+      <path d="M865 58 874 67 798 143 789 134Z"/>
+    </g>
+    <path d="M816 199h56l24-24h40M792 38h-31l-25 25h-30" stroke="#4f9990" stroke-width="1" fill="none"/>
+    <path d="M826 105l39-39M772 134l26 26" stroke="#8cdbcc" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <circle cx="865" cy="66" r="4" fill="#8cdbcc"/>
+    <circle cx="706" cy="63" r="2.5" fill="#8cdbcc"/>
+  </g>
+
+  <rect x="46" y="47" width="19" height="2" rx="1" fill="#8cdbcc"/>
+  <text x="76" y="54" fill="#a3b5b3" font-family="Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2.2">@DAVID-FRUEHWIRT</text>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="96" font-weight="800" letter-spacing="-5">
+    <text x="48" y="149" fill="none" stroke="#4f9990" stroke-width="1.1" opacity=".76" aria-hidden="true">David Frühwirt</text>
+    <text x="44" y="144" fill="url(#wordmark)">David Frühwirt</text>
+  </g>
+
+  <text x="48" y="193" fill="#a3b5b3" font-family="Consolas, monospace" font-size="15" font-weight="600" letter-spacing="2">FULL-STACK DEVELOPMENT</text>
+</svg>

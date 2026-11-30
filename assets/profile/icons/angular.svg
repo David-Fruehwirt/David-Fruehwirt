@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="30" viewBox="0 0 89 30" role="img" aria-label="Angular">
+  <!-- Logo from https://github.com/simple-icons/simple-icons -->
+  <rect x=".5" y=".5" width="88" height="29" rx="7.5" fill="#172628" stroke="#385353"/>
+  <svg x="10" y="7" width="16" height="16" viewBox="0 0 24 24" fill="#a6d2c9" color="#a6d2c9"><path d="M16.712 17.711H7.288l-1.204 2.916L12 24l5.916-3.373-1.204-2.916ZM14.692 0l7.832 16.855.814-12.856L14.692 0ZM9.308 0 .662 3.999l.814 12.856L9.308 0Zm-.405 13.93h6.198L12 6.396 8.903 13.93Z"/></svg>
+  <text x="33" y="19.5" fill="#f0f6f5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Angular</text>
+</svg>
