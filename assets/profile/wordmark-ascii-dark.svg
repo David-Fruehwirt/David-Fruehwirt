@@ -1,25 +1,150 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="746" height="125" viewBox="0 0 746 125" role="img" aria-labelledby="name">
   <title id="name">David Frühwirt</title>
-  <g xml:space="preserve" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">
+  <g font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">
   <g transform="translate(6 0)" fill="#e2eaf3">
-    <text y="16" textLength="264" lengthAdjust="spacingAndGlyphs">                                 </text>
-    <text y="30" textLength="264" lengthAdjust="spacingAndGlyphs">####    ###   ## ##  #####  #### </text>
-    <text y="44" textLength="264" lengthAdjust="spacingAndGlyphs">## ##  ## ##  ## ##    #    ## ##</text>
-    <text y="58" textLength="264" lengthAdjust="spacingAndGlyphs">##  #  ## ##  ## ##    #    ##  #</text>
-    <text y="72" textLength="264" lengthAdjust="spacingAndGlyphs">##  #  #####  ## ##    #    ##  #</text>
-    <text y="86" textLength="264" lengthAdjust="spacingAndGlyphs">##  #  ## ##  ## ##    #    ##  #</text>
-    <text y="100" textLength="264" lengthAdjust="spacingAndGlyphs">## ##  ## ##   ###     #    ## ##</text>
-    <text y="114" textLength="264" lengthAdjust="spacingAndGlyphs">####   ## ##    #    #####  #### </text>
+    <text x="0" y="30">####</text>
+    <text x="64" y="30">###</text>
+    <text x="112" y="30">##</text>
+    <text x="136" y="30">##</text>
+    <text x="168" y="30">#####</text>
+    <text x="224" y="30">####</text>
+    <text x="0" y="44">##</text>
+    <text x="24" y="44">##</text>
+    <text x="56" y="44">##</text>
+    <text x="80" y="44">##</text>
+    <text x="112" y="44">##</text>
+    <text x="136" y="44">##</text>
+    <text x="184" y="44">#</text>
+    <text x="224" y="44">##</text>
+    <text x="248" y="44">##</text>
+    <text x="0" y="58">##</text>
+    <text x="32" y="58">#</text>
+    <text x="56" y="58">##</text>
+    <text x="80" y="58">##</text>
+    <text x="112" y="58">##</text>
+    <text x="136" y="58">##</text>
+    <text x="184" y="58">#</text>
+    <text x="224" y="58">##</text>
+    <text x="256" y="58">#</text>
+    <text x="0" y="72">##</text>
+    <text x="32" y="72">#</text>
+    <text x="56" y="72">#####</text>
+    <text x="112" y="72">##</text>
+    <text x="136" y="72">##</text>
+    <text x="184" y="72">#</text>
+    <text x="224" y="72">##</text>
+    <text x="256" y="72">#</text>
+    <text x="0" y="86">##</text>
+    <text x="32" y="86">#</text>
+    <text x="56" y="86">##</text>
+    <text x="80" y="86">##</text>
+    <text x="112" y="86">##</text>
+    <text x="136" y="86">##</text>
+    <text x="184" y="86">#</text>
+    <text x="224" y="86">##</text>
+    <text x="256" y="86">#</text>
+    <text x="0" y="100">##</text>
+    <text x="24" y="100">##</text>
+    <text x="56" y="100">##</text>
+    <text x="80" y="100">##</text>
+    <text x="120" y="100">###</text>
+    <text x="184" y="100">#</text>
+    <text x="224" y="100">##</text>
+    <text x="248" y="100">##</text>
+    <text x="0" y="114">####</text>
+    <text x="56" y="114">##</text>
+    <text x="80" y="114">##</text>
+    <text x="128" y="114">#</text>
+    <text x="168" y="114">#####</text>
+    <text x="224" y="114">####</text>
   </g>
   <g transform="translate(302 0)" fill="#aebfd0">
-    <text y="16" textLength="432" lengthAdjust="spacingAndGlyphs">               # #                                    </text>
-    <text y="30" textLength="432" lengthAdjust="spacingAndGlyphs">#####  ####   ## ##  ## ##  #   #  #####  ####   #####</text>
-    <text y="44" textLength="432" lengthAdjust="spacingAndGlyphs">##     ## ##  ## ##  ## ##  #   #    #    ## ##    #  </text>
-    <text y="58" textLength="432" lengthAdjust="spacingAndGlyphs">##     ## ##  ## ##  ## ##  #   #    #    ## ##    #  </text>
-    <text y="72" textLength="432" lengthAdjust="spacingAndGlyphs">####   ####   ## ##  #####  # # #    #    ####     #  </text>
-    <text y="86" textLength="432" lengthAdjust="spacingAndGlyphs">##     ###    ## ##  ## ##  # # #    #    ###      #  </text>
-    <text y="100" textLength="432" lengthAdjust="spacingAndGlyphs">##     ## ##  ## ##  ## ##  #####    #    ## ##    #  </text>
-    <text y="114" textLength="432" lengthAdjust="spacingAndGlyphs">##     ## ##   ###   ## ##   # #   #####  ## ##    #  </text>
+    <text x="120" y="16">#</text>
+    <text x="136" y="16">#</text>
+    <text x="0" y="30">#####</text>
+    <text x="56" y="30">####</text>
+    <text x="112" y="30">##</text>
+    <text x="136" y="30">##</text>
+    <text x="168" y="30">##</text>
+    <text x="192" y="30">##</text>
+    <text x="224" y="30">#</text>
+    <text x="256" y="30">#</text>
+    <text x="280" y="30">#####</text>
+    <text x="336" y="30">####</text>
+    <text x="392" y="30">#####</text>
+    <text x="0" y="44">##</text>
+    <text x="56" y="44">##</text>
+    <text x="80" y="44">##</text>
+    <text x="112" y="44">##</text>
+    <text x="136" y="44">##</text>
+    <text x="168" y="44">##</text>
+    <text x="192" y="44">##</text>
+    <text x="224" y="44">#</text>
+    <text x="256" y="44">#</text>
+    <text x="296" y="44">#</text>
+    <text x="336" y="44">##</text>
+    <text x="360" y="44">##</text>
+    <text x="408" y="44">#</text>
+    <text x="0" y="58">##</text>
+    <text x="56" y="58">##</text>
+    <text x="80" y="58">##</text>
+    <text x="112" y="58">##</text>
+    <text x="136" y="58">##</text>
+    <text x="168" y="58">##</text>
+    <text x="192" y="58">##</text>
+    <text x="224" y="58">#</text>
+    <text x="256" y="58">#</text>
+    <text x="296" y="58">#</text>
+    <text x="336" y="58">##</text>
+    <text x="360" y="58">##</text>
+    <text x="408" y="58">#</text>
+    <text x="0" y="72">####</text>
+    <text x="56" y="72">####</text>
+    <text x="112" y="72">##</text>
+    <text x="136" y="72">##</text>
+    <text x="168" y="72">#####</text>
+    <text x="224" y="72">#</text>
+    <text x="240" y="72">#</text>
+    <text x="256" y="72">#</text>
+    <text x="296" y="72">#</text>
+    <text x="336" y="72">####</text>
+    <text x="408" y="72">#</text>
+    <text x="0" y="86">##</text>
+    <text x="56" y="86">###</text>
+    <text x="112" y="86">##</text>
+    <text x="136" y="86">##</text>
+    <text x="168" y="86">##</text>
+    <text x="192" y="86">##</text>
+    <text x="224" y="86">#</text>
+    <text x="240" y="86">#</text>
+    <text x="256" y="86">#</text>
+    <text x="296" y="86">#</text>
+    <text x="336" y="86">###</text>
+    <text x="408" y="86">#</text>
+    <text x="0" y="100">##</text>
+    <text x="56" y="100">##</text>
+    <text x="80" y="100">##</text>
+    <text x="112" y="100">##</text>
+    <text x="136" y="100">##</text>
+    <text x="168" y="100">##</text>
+    <text x="192" y="100">##</text>
+    <text x="224" y="100">#####</text>
+    <text x="296" y="100">#</text>
+    <text x="336" y="100">##</text>
+    <text x="360" y="100">##</text>
+    <text x="408" y="100">#</text>
+    <text x="0" y="114">##</text>
+    <text x="56" y="114">##</text>
+    <text x="80" y="114">##</text>
+    <text x="120" y="114">###</text>
+    <text x="168" y="114">##</text>
+    <text x="192" y="114">##</text>
+    <text x="232" y="114">#</text>
+    <text x="248" y="114">#</text>
+    <text x="280" y="114">#####</text>
+    <text x="336" y="114">##</text>
+    <text x="360" y="114">##</text>
+    <text x="408" y="114">#</text>
   </g>
   </g>
 </svg>
