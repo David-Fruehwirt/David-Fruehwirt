@@ -1,7 +1,7 @@
 <h1>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/wordmark-ascii-dark.svg">
-    <img src="./assets/profile/wordmark-ascii-light.svg" width="850" alt="David Frühwirt">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/David-Fruehwirt/David-Fruehwirt/5518acedb07ddc9363b0303980723784e662e1ca/assets/profile/wordmark-ascii-dark.svg">
+    <img src="https://raw.githubusercontent.com/David-Fruehwirt/David-Fruehwirt/5518acedb07ddc9363b0303980723784e662e1ca/assets/profile/wordmark-ascii-light.svg" width="850" alt="David Frühwirt">
   </picture>
 </h1>
 
